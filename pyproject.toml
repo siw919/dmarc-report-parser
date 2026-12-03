@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dmarc-report-parser"
+version = "0.1.0"
+description = "Read DMARC aggregate (rua) reports safely and see who sends mail as your domain."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "SecureXcel" }]
+requires-python = ">=3.8"
+keywords = ["dmarc", "rua", "aggregate report", "email security", "spf", "dkim"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Communications :: Email",
+    "Topic :: Security",
+    "Environment :: Console",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://securexcel.com/tools/dmarc-report-analyzer"
+Source = "https://github.com/siw919/dmarc-report-parser"
+Issues = "https://github.com/siw919/dmarc-report-parser/issues"
+
+[project.scripts]
+dmarc-report = "dmarcreport.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
